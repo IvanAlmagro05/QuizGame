@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Introduce hasta 6 jugadores"
+            android:layout_gravity="center"
+            android:textSize="20sp"/>
+
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j1" android:hint="Jugador 1"/>
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j2" android:hint="Jugador 2"/>
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j3" android:hint="Jugador 3"/>
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j4" android:hint="Jugador 4"/>
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j5" android:hint="Jugador 5"/>
+        <EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/j6" android:hint="Jugador 6"/>
+
+        <Button
+            android:id="@+id/btnStart"
+            android:text="Empezar Juego"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:backgroundTint="#00FFFF"
+            android:textColor="@color/black"/>
+
+
+
+    </LinearLayout>
+</ScrollView>
